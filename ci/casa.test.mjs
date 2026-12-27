@@ -1,4 +1,4 @@
-// A trava de portões da página da casa, com uma casa de mentira: node --test android/ci/casa.test.mjs
+// A trava de portões da página da casa, com uma casa de mentira: node --test ci/casa.test.mjs
 import assert from 'node:assert';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';

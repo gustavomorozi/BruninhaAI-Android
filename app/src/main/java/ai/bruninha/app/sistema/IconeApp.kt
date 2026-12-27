@@ -87,7 +87,7 @@ object IconeApp {
             .build()
     }
 
-    /** O desenho de res/drawable/icone.xml (android/ci/icone.py), pintado na cor exata, com o centro claro. */
+    /** O desenho de res/drawable/icone.xml (ci/icone.py), pintado na cor exata, com o centro claro. */
     private fun desenhar(c: Context, cor: Int): Bitmap {
         val imagem = Bitmap.createBitmap(LADO, LADO, Bitmap.Config.ARGB_8888)
         val tela = Canvas(imagem)

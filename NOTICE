@@ -1,0 +1,16 @@
+BruninhaAI para Android
+Copyright 2026 The BruninhaAI contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This application is the Android companion of BruninhaAI for Windows
+(https://github.com/gustavomorozi/BruninhaAI), a derivative work of Open Ultron,
+Copyright 2026 Nitish (https://github.com/codeWithNitish01), which is itself
+based on OpenJarvis (https://github.com/open-jarvis/OpenJarvis), Copyright The
+OpenJarvis Authors and contributors. All are under the Apache License 2.0.
+
+It is not affiliated with or endorsed by the authors of Open Ultron, OpenJarvis
+or Home Assistant.
+
+Name recognition uses Vosk (https://alphacephei.com/vosk, Apache License 2.0);
+its models are downloaded on the phone and used unmodified.

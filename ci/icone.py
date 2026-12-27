@@ -1,6 +1,6 @@
 """Desenha o ícone do app: uma esfera de rede, como a da tela, nas cores prontas. Só gera os XML de res/.
 
-python android/ci/icone.py [previa.png]   (a prévia precisa do Pillow)
+python ci/icone.py [previa.png]   (a prévia precisa do Pillow)
 """
 import math
 import random
@@ -91,7 +91,7 @@ def desenho(cor):
     so = cor is None
     base = "#FFFFFF" if so else cor
     claro = base if so else mistura(base, "#FFFFFF", 0.55)
-    x = '<?xml version="1.0" encoding="utf-8"?>\n<!-- Gerado por android/ci/icone.py -->\n'
+    x = '<?xml version="1.0" encoding="utf-8"?>\n<!-- Gerado por ci/icone.py -->\n'
     x += '<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"\n'
     x += '    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">\n'
     if not so:
